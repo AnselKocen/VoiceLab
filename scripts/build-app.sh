@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+mkdir -p "$ROOT/.runtime/clang-cache" "$ROOT/.runtime/swift-cache"
+export CLANG_MODULE_CACHE_PATH="$ROOT/.runtime/clang-cache"
+export SWIFTPM_MODULECACHE_OVERRIDE="$ROOT/.runtime/swift-cache"
+swift build -c release --disable-sandbox --cache-path "$ROOT/.runtime/swiftpm-cache" --config-path "$ROOT/.runtime/swiftpm-config" --security-path "$ROOT/.runtime/swiftpm-security"
+APP="$ROOT/dist/声线工坊.app"
+mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+cp "$ROOT/.build/release/VoiceLab" "$APP/Contents/MacOS/VoiceLab"
+cp "$ROOT/config/Info.plist" "$APP/Contents/Info.plist"
+printf '%s' "$ROOT" > "$APP/Contents/Resources/ProjectRoot.txt"
+codesign --force --sign - --identifier local.voicelab.desktop "$APP"
+echo "已构建：$APP"

@@ -1,0 +1,50 @@
+{
+  "pack_id": "voicelab-basic-mandarin-v1",
+  "dataset": "AISHELL-3",
+  "publisher": "Beijing Shell Shell Technology Co., Ltd.",
+  "license": "Apache-2.0",
+  "dataset_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3",
+  "speaker_metadata_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3/blob/main/spk-info.txt",
+  "modifications": "WAV bytes unchanged; filenames renamed.",
+  "voices": [
+    {
+      "name": "男声·普通话",
+      "file": "男声-普通话.wav",
+      "speaker_id": "SSB0261",
+      "gender": "male",
+      "age_group": "C:26-40",
+      "accent": "north",
+      "duration_seconds": 6.349977324263039,
+      "sample_rate": 44100,
+      "channels": 1,
+      "sha256": "2ec0cc836d4ec8f17fd63333268eafeec96313acbf5bfc17eb12a72887a83d27",
+      "source_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3/resolve/main/train/wav/SSB0261/SSB02610084.wav?download=1"
+    },
+    {
+      "name": "童声·普通话（女孩）",
+      "file": "童声-普通话-女孩.wav",
+      "speaker_id": "SSB0393",
+      "gender": "female",
+      "age_group": "A:<14",
+      "accent": "north",
+      "duration_seconds": 6.259274376417234,
+      "sample_rate": 44100,
+      "channels": 1,
+      "sha256": "555fae4779bdb4609f2b39cfddd3352cdfb4aadcbfe5fccf93075d24800012ba",
+      "source_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3/resolve/main/train/wav/SSB0393/SSB03930076.wav"
+    },
+    {
+      "name": "女声·普通话",
+      "file": "女声-普通话.wav",
+      "speaker_id": "SSB0011",
+      "gender": "female",
+      "age_group": "C:26-40",
+      "accent": "north",
+      "duration_seconds": 9.451179138321995,
+      "sample_rate": 44100,
+      "channels": 1,
+      "sha256": "98da33b30635756e96c56845b72dae00c8243d415fecdae13b6a496722ecac87",
+      "source_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3/resolve/main/train/wav/SSB0011/SSB00110095.wav"
+    }
+  ]
+}

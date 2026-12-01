@@ -1,0 +1,20 @@
+{
+  "project": "Silero VAD",
+  "repository": "https://github.com/snakers4/silero-vad",
+  "version": "v6.3",
+  "revision": "63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01",
+  "license": "MIT",
+  "license_file": "LICENSE-silero-vad.txt",
+  "model_file": "silero_vad.jit",
+  "model_source": "https://github.com/snakers4/silero-vad/blob/63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01/src/silero_vad/data/silero_vad.jit",
+  "model_git_blob_sha1": "3d1aa7242376445e874901b97e353ae875dcaf33",
+  "sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a",
+  "size_bytes": 2241404,
+  "retrieved_date": "2026-12-01",
+  "sampling_rates": [
+    8000,
+    16000
+  ],
+  "window_samples_16k": 512,
+  "modifications": "None; original upstream TorchScript bytes."
+}

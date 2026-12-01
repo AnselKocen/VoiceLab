@@ -1,0 +1,11 @@
+{
+  "name": "uv",
+  "version": "0.9.13",
+  "platform": "macOS-arm64",
+  "filename": "uv-0.9.13-py3-none-macosx_11_0_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/a3/d1/0f0c8dc2125709a8e072b73e5e89da9f016d492ca88b909b23b3006c2b51/uv-0.9.13-py3-none-macosx_11_0_arm64.whl",
+  "sha256": "318d0b9a39fa26f95a428a551d44cbefdfd58178954a831669248a42f39d3c75",
+  "executable_sha256": "11609c939296348c7cc1e1231b3fbf7ca90a603a4c494ec72b59d7ceafa695e1",
+  "license": "MIT OR Apache-2.0",
+  "upstream": "https://github.com/astral-sh/uv/releases/tag/0.9.13"
+}

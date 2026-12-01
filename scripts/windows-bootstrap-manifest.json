@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "uv_windows": {
+      "file": "uv-windows-x64.zip",
+      "version": "0.9.13",
+      "url": "https://files.pythonhosted.org/packages/2f/e0/718b433acf811388e309936524be5786b8e0cc8ff23128f9cc29a34c075b/uv-0.9.13-py3-none-win_amd64.whl",
+      "sha256": "5732cd0fe09365fa5ad2c0a2d0c007bb152a2aa3c48e79f570eec13fc235d59d",
+      "archive_format": "zip (official PyPI Windows wheel)"
+    },
+    "python_windows": {
+      "file": "python-windows-x64.tar.gz",
+      "version": "3.10.19+20251120",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20251120/cpython-3.10.19%2B20251120-x86_64-pc-windows-msvc-install_only.tar.gz",
+      "fallback_urls": [
+        "https://api.github.com/repos/astral-sh/python-build-standalone/releases/assets/318880957?download=1"
+      ],
+      "sha256": "ebefd3c8738e982107395ccb625b97245b0ec55b8e2766b7afd301ee5ef2b85d"
+    },
+    "vc_redist_x64": {
+      "file": "vc_redist.x64.exe",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/78d061c5-9ef3-42ab-98ed-3309d1095dc4/9C02C9ED120F671B900E6B9471D890E3B2414117A7E53F4AE2E855466FA2B7C9/VC_redist.x64.exe",
+      "sha256": "9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9",
+      "publisher": "Microsoft Corporation"
+    },
+    "vbcable": {
+      "file": "VBCABLE_Driver_Pack46.zip",
+      "version": "46",
+      "url": "https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack46.zip",
+      "sha256": "bc44e8974191a5a2427d6c979e2dab08dbb09925f3f435dfa2f0ba3e45b6eb90",
+      "publisher": "Vincent Burel / VB-Audio"
+    }
+  }
+}
